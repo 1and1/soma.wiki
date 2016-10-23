@@ -1,0 +1,255 @@
+### SOMA
+
+* Data Model
+  * [Tree](https://github.com/1and1/soma/wiki/DataModel_01Tree)
+  * [Properties](https://github.com/1and1/soma/wiki/DataModel_02Properties)
+  * [Views](https://github.com/1and1/soma/wiki/DataModel_03Views)
+  * [Inheritance](https://github.com/1and1/soma/wiki/DataModel_04Inheritance)
+* [Check Deployment Workflow](https://github.com/1and1/soma/wiki/CheckDeploymentWorkflow)
+
+### somaadm command reference
+
+* init
+* attributes
+  * create
+  * delete
+  * list
+  * show
+* buckets
+  * create
+  * delete
+  * restore
+  * purge
+  * freeze
+  * thaw
+  * rename
+  * list
+  * show
+  * tree
+  * property
+    * [add](https://github.com/1and1/soma/wiki/BucketsPropertyAdd)
+    * delete
+* capabilities
+  * [declare](https://github.com/1and1/soma/wiki/CapabilitiesDeclare)
+  * revoke
+  * list
+  * show
+* checks
+  * [create](https://github.com/1and1/soma/wiki/ChecksCreate)
+  * [delete](https://github.com/1and1/soma/wiki/ChecksDelete)
+  * [list](https://github.com/1and1/soma/wiki/ChecksList)
+  * [show](https://github.com/1and1/soma/wiki/ChecksShow)
+* clusters
+  * create
+  * delete
+  * rename
+  * list
+  * show
+  * tree
+  * members
+    * add
+    * delete
+    * list
+  * property
+    * add
+    * delete
+* datacenters
+  * add
+  * remove
+  * rename
+  * list
+  * show
+  * synclist
+* environments
+  * add
+  * remove
+  * rename
+  * list
+  * show
+* groups
+  * create
+  * delete
+  * rename
+  * list
+  * show
+  * tree
+  * members
+    * add
+    * delete
+    * list
+  * property
+    * add
+    * delete
+* jobs
+  * list
+  * show
+  * local
+    * outstanding
+    * update
+    * list
+    * prune
+* levels
+  * create
+  * delete
+  * list
+  * show
+* metrics
+  * create
+  * delete
+  * list
+  * show
+* modes
+  * create
+  * delete
+  * list
+  * show
+* monitoring
+  * create
+  * delete
+  * list
+  * show
+* nodes
+  * create
+  * delete
+  * purge
+  * restore
+  * update
+  * rename
+  * repossess
+  * relocate
+  * online
+  * offline
+  * assign
+  * list
+  * synclist
+  * show
+  * tree
+  * config
+  * property
+    * add
+    * delete
+* oncall
+  * add
+  * remove
+  * rename
+  * update
+  * list
+  * show
+  * member
+    * add
+    * remove
+    * list
+* permissions
+  * category
+    * add
+    * remove
+    * list
+    * show
+  * add
+  * remove
+  * list
+  * show
+* predicates
+  * create
+  * delete
+  * list
+  * show
+* property
+  * create
+  * delete
+  * show
+  * list
+* providers
+  * create
+  * delete
+  * list
+  * show
+* rights
+  * grant
+    * global
+    * system
+  * revoke
+    * global
+    * system
+* repository
+  * create
+  * delete
+  * restore
+  * purge
+  * clear
+  * rename
+  * repossess
+  * activate
+  * list
+  * show
+  * tree
+  * property
+* servers
+  * [create](https://github.com/1and1/soma/wiki/ServersCreate)
+  * delete
+  * [update](https://github.com/1and1/soma/wiki/ServersUpdate)
+  * list
+  * synclist
+  * show
+  * null
+* states
+  * add
+  * remove
+  * rename
+  * list
+  * show
+* status
+  * create
+  * delete
+  * list
+  * show
+* teams
+  * add
+  * remove
+  * rename
+  * migrate
+  * list
+  * synclist
+  * show
+  * update
+* types
+  * add
+  * remove
+  * rename
+  * list
+  * show
+* units
+  * create
+  * delete
+  * list
+  * show
+* users
+  * create
+  * delete
+  * purge
+  * update
+  * activate
+  * password
+    * [update](https://github.com/1and1/soma/wiki/UsersPasswordUpdate)
+  * list
+  * show
+  * synclist
+* validity
+  * create
+  * delete
+  * list
+  * show
+* views
+  * add
+  * remove
+  * rename
+  * list
+  * show
+* ops
+  * [bootstrap](https://github.com/1and1/soma/wiki/OpsBootstrap)
+  * [dumptoken](https://github.com/1and1/soma/wiki/OpsDumptoken)
+  * [shutdown](https://github.com/1and1/soma/wiki/OpsShutdown)
+  * repository
+    * [stop](https://github.com/1and1/soma/wiki/OpsRepositoryStop)
+    * [rebuild](https://github.com/1and1/soma/wiki/OpsRepositoryRebuild)
+    * [restart](https://github.com/1and1/soma/wiki/OpsRepositoryRestart)
